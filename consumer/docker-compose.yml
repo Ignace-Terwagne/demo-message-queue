@@ -1,0 +1,16 @@
+services:
+  consumer:
+    build: .
+    environment:
+      - RABBITMQ_HOST=204.168.161.53
+      - CONSUMER_QUEUE=inventory
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+  
+  consumer2:
+    build: .
+    environment:
+      - RABBITMQ_HOST=204.168.161.53
+      - CONSUMER_QUEUE=inventory
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
